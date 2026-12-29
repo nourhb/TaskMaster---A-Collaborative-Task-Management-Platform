@@ -1,5 +1,12 @@
 # TaskMaster — A Collaborative Task Management Platform
 
+## Screenshots
+
+![Home screen](screenshots/home.png)
+
+![Mobile view](screenshots/mobile.png)
+
+
 A full-stack web application for team task management and collaboration.
 
 - **Backend:** Laravel (PHP 8.1+) + MySQL — REST API, JWT auth, projects, Kanban tasks, notifications, file uploads.
